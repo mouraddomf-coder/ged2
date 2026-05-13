@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart GED – Comptabilité IA | Automatisez vos déclarations fiscales</title>
+  <meta name="description" content="Importez vos documents, laissez l'IA les classer, contrôlez et automatisez vos déclarations fiscales en un clic. La plateforme comptable IA #1." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========================================================
+       NAVBAR
+       ======================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo" id="logoLink">
+        <img src="assets/images/logo.png" alt="Smart GED" class="logo-img" />
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features" class="nav-link">Fonctionnalités</a></li>
+        <li><a href="#how-it-works" class="nav-link">Comment ça marche</a></li>
+        <li><a href="#trust" class="nav-link">Clients</a></li>
+        <li><a href="#pricing" class="nav-link">Tarifs</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="#" class="btn btn-ghost" id="loginBtn">Se connecter</a>
+        <a href="#cta" class="btn btn-primary btn-glow" id="navDemoBtn">Demander une démo</a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#features" class="mobile-link">Fonctionnalités</a>
+      <a href="#how-it-works" class="mobile-link">Comment ça marche</a>
+      <a href="#trust" class="mobile-link">Clients</a>
+      <a href="#pricing" class="mobile-link">Tarifs</a>
+      <div class="mobile-divider"></div>
+      <a href="#cta" class="btn btn-primary" style="text-align:center;" id="mobileDemoBtn">Demander une démo</a>
+    </div>
+  </nav>
+
+  <!-- ========================================================
+       HERO
+       ======================================================== -->
+  <section class="hero" id="hero">
+    <!-- Canvas for particles -->
+    <canvas id="heroParticles" class="hero-particles"></canvas>
+
+    <!-- Background orbs -->
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+    <div class="hero-grid"></div>
+
+    <div class="container hero-inner">
+      <!-- Left: Content -->
+      <div class="hero-content" id="heroContent">
+        <div class="hero-badge reveal-up">
+          <span class="badge-pulse"></span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          <span>IA v2.0 — Classement automatique disponible</span>
+        </div>
+
+        <h1 class="hero-title reveal-up" style="--delay:.08s">
+          Réinventez la<br/>
+          <span class="gradient-text">comptabilité</span> avec<br/>
+          l'Intelligence Artificielle
+        </h1>
+
+        <p class="hero-subtitle reveal-up" style="--delay:.16s">
+          Importez vos documents, laissez l'IA les classer, contrôlez et automatisez vos déclarations fiscales en un clic.
+        </p>
+
+        <div class="hero-actions reveal-up" style="--delay:.24s">
+          <a href="#cta" class="btn btn-primary btn-xl btn-glow" id="heroDemoBtn">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Demander une démo
+          </a>
+          <a href="#how-it-works" class="btn btn-glass btn-xl" id="heroDiscoverBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+            Découvrir la plateforme
+          </a>
+        </div>
+
+        <div class="hero-trust reveal-up" style="--delay:.32s">
+          <div class="trust-avatars">
+            <div class="t-avatar" style="background:linear-gradient(135deg,#667eea,#764ba2)">KA</div>
+            <div class="t-avatar" style="background:linear-gradient(135deg,#f093fb,#f5576c)">SB</div>
+            <div class="t-avatar" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">MO</div>
+            <div class="t-avatar" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">RA</div>
+          </div>
+          <div class="trust-text">
+            <span class="trust-stars">★★★★★</span>
+            <span><strong>500+</strong> cabinets nous font confiance</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Dashboard visual -->
+      <div class="hero-visual reveal-right" id="heroVisual">
+        <div class="dashboard-glow-ring"></div>
+        <div class="dashboard-container">
+          <img
+            src="assets/images/hero-dashboard.png"
+            alt="Smart GED – Dashboard IA comptable"
+            class="dashboard-img"
+            id="dashboardImg"
+          />
+          <!-- Floating stat cards -->
+          <div class="hero-float-card fc-top-left">
+            <div class="fc-dot fc-dot-green"></div>
+            <div>
+              <div class="fc-val">342</div>
+              <div class="fc-lbl">Docs traités</div>
+            </div>
+          </div>
+          <div class="hero-float-card fc-top-right">
+            <div class="fc-dot fc-dot-purple"></div>
+            <div>
+              <div class="fc-val">99.8%</div>
+              <div class="fc-lbl">Précision IA</div>
+            </div>
+          </div>
+          <div class="hero-float-card fc-bottom-center">
+            <div class="fc-icon-wrap">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <div>
+              <div class="fc-val">14 580 DHS</div>
+              <div class="fc-lbl">TVA générée</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator reveal-up" style="--delay:.5s">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Défiler</span>
+    </div>
+
+    <!-- Logos strip -->
+    <div class="logos-strip">
+      <div class="container">
+        <span class="logos-label">Ils nous font confiance</span>
+        <div class="logos-track">
+          <div class="logos-slide">
+            <span class="logo-item">Fiduciaire Atlas</span>
+            <span class="logo-item">Cabinet Zenith</span>
+            <span class="logo-item">PME Digital</span>
+            <span class="logo-item">Compta Pro</span>
+            <span class="logo-item">Cabinet BRD</span>
+            <span class="logo-item">InnovFinance</span>
+            <span class="logo-item">TaxFlow</span>
+            <!-- duplicate for infinite loop -->
+            <span class="logo-item">Fiduciaire Atlas</span>
+            <span class="logo-item">Cabinet Zenith</span>
+            <span class="logo-item">PME Digital</span>
+            <span class="logo-item">Compta Pro</span>
+            <span class="logo-item">Cabinet BRD</span>
+            <span class="logo-item">InnovFinance</span>
+            <span class="logo-item">TaxFlow</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       FEATURES
+       ======================================================== -->
+  <section class="features section-pad" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Fonctionnalités</span>
+        <h2 class="section-title reveal-up" style="--delay:.06s">Tout ce dont votre cabinet a besoin</h2>
+        <p class="section-subtitle reveal-up" style="--delay:.12s">Une plateforme comptable intelligente qui automatise chaque étape du workflow.</p>
+      </div>
+
+      <div class="features-bento">
+
+        <!-- Card 1: Import – Large -->
+        <div class="feat-card feat-card-large reveal-up" id="feat1">
+          <div class="feat-card-inner">
+            <div class="feat-icon icon-blue">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </div>
+            <h3>Importation Simplifiée</h3>
+            <p>Importez facilement factures d'achat, de vente et notes de frais. Recherche intelligente et drag &amp; drop intuitif.</p>
+            <ul class="feat-list">
+              <li>Drag &amp; drop + scan automatique</li>
+              <li>Recherche intelligente instantanée</li>
+              <li>Support PDF, JPG, PNG, CSV</li>
+            </ul>
+            <div class="feat-tags">
+              <span class="ftag ftag-blue">PDF</span>
+              <span class="ftag ftag-green">Scan ✓</span>
+              <span class="ftag ftag-purple">Smart Search</span>
+            </div>
+          </div>
+          <div class="feat-visual">
+            <img src="assets/images/feature-import.png" alt="Interface importation" />
+
+          </div>
+          <div class="feat-card-glow"></div>
+        </div>
+
+        <!-- Card 2: AI – Large -->
+        <div class="feat-card feat-card-large reveal-up" id="feat2" style="--delay:.08s">
+          <div class="feat-card-inner">
+            <div class="feat-icon icon-purple">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+            </div>
+            <h3>Intelligence Artificielle (LIA)</h3>
+            <p>Classement automatique par type de document, fournisseur ou client. IA capable de détecter anomalies et doublons.</p>
+            <ul class="feat-list">
+              <li>Classement automatique</li>
+              <li>Détection d'anomalies &amp; doublons</li>
+              <li>Reconnaissance fournisseur / client</li>
+            </ul>
+            <div class="feat-tags">
+              <span class="ftag ftag-purple">IA Active</span>
+              <span class="ftag ftag-orange">Anomalie détectée</span>
+              <span class="ftag ftag-green">99.8% précision</span>
+            </div>
+          </div>
+          <div class="feat-visual">
+            <img src="assets/images/feature-ai.png" alt="IA classification" />
+
+          </div>
+          <div class="feat-card-glow"></div>
+        </div>
+
+        <!-- Card 3: Sécurité – Large -->
+        <div class="feat-card feat-card-large reveal-up" id="feat3" style="--delay:.14s">
+          <div class="feat-card-inner">
+            <div class="feat-icon icon-green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Contrôle &amp; Sécurité</h3>
+            <p>Gestion des notes de frais, suivi des validations par utilisateur, détection automatique des doublons.</p>
+            <div class="feat-badge-anim">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Sécurisé &amp; Conforme
+            </div>
+            <div class="feat-tags" style="margin-top:.75rem">
+              <span class="ftag ftag-green">Doublon ✓</span>
+              <span class="ftag ftag-blue">Validé</span>
+            </div>
+          </div>
+          <div class="feat-visual">
+            <img src="assets/images/feature-security.png" alt="Interface Contrôle et Sécurité" />
+          </div>
+          <div class="feat-card-glow"></div>
+        </div>
+
+        <!-- Card 4: Automatisation – Large -->
+        <div class="feat-card feat-card-large reveal-up" id="feat4" style="--delay:.2s">
+          <div class="feat-card-inner">
+            <div class="feat-icon icon-orange">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Automatisation des Livrables</h3>
+            <p>Génération automatique de TVA, bilan et liasse fiscale. Dépôt direct vers DGI sans intervention manuelle.</p>
+            <div class="auto-pipeline">
+              <span class="pipe-step">TVA</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+              <span class="pipe-step">Bilan</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+              <span class="pipe-step pipe-dgi">DGI ✓</span>
+            </div>
+          </div>
+          <div class="feat-visual">
+            <img src="assets/images/feature-automation.png" alt="Interface Automatisation des Livrables" />
+          </div>
+          <div class="feat-card-glow"></div>
+        </div>
+
+        <!-- Card 5: Polyvalence – Wide -->
+        <div class="feat-card feat-card-wide reveal-up" id="feat5" style="--delay:.26s">
+          <div class="feat-card-inner">
+            <div class="feat-icon icon-indigo">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+            </div>
+            <div>
+              <h3>Polyvalence Totale</h3>
+              <p>Adapté aux fiduciaires, PME et grands groupes. Flexible, personnalisable et rapide à déployer.</p>
+            </div>
+          </div>
+          <div class="polyvalence-cards">
+            <div class="poly-card">
+              <span class="poly-emoji">🏢</span>
+              <span>Fiduciaires</span>
+            </div>
+            <div class="poly-card">
+              <span class="poly-emoji">🚀</span>
+              <span>PME</span>
+            </div>
+            <div class="poly-card">
+              <span class="poly-emoji">🌐</span>
+              <span>Grands groupes</span>
+            </div>
+            <div class="poly-card">
+              <span class="poly-emoji">📊</span>
+              <span>Expert-comptables</span>
+            </div>
+          </div>
+          <div class="feat-card-glow"></div>
+        </div>
+
+      </div><!-- /bento -->
+    </div>
+  </section>
+
+  <!-- ========================================================
+       HOW IT WORKS
+       ======================================================== -->
+  <section class="hiw section-pad" id="how-it-works">
+    <div class="hiw-bg">
+      <div class="hiw-orb hiw-orb-1"></div>
+      <div class="hiw-orb hiw-orb-2"></div>
+    </div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Comment ça marche</span>
+        <h2 class="section-title reveal-up" style="--delay:.06s">De l'import au livrable fiscal<br/>en 4 étapes</h2>
+        <p class="section-subtitle reveal-up" style="--delay:.12s">Smart GED prend en charge l'intégralité du workflow comptable avec une précision inégalée.</p>
+      </div>
+
+      <div class="timeline-container reveal-up" style="--delay:.18s">
+        <!-- Timeline line -->
+        <div class="timeline-line" id="timelineLine">
+          <div class="timeline-progress" id="timelineProgress"></div>
+        </div>
+
+        <!-- Steps -->
+        <div class="timeline-steps">
+          <div class="t-step active" id="tstep1" data-step="1">
+            <div class="t-step-bubble">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </div>
+            <div class="t-step-num">01</div>
+            <div class="t-step-body">
+              <h3>Importez vos documents</h3>
+              <p>Glissez-déposez vos factures, notes de frais et relevés bancaires. Notre scanner les lit instantanément.</p>
+              <div class="t-step-tags">
+                <span>Drag &amp; Drop</span>
+                <span>Scan</span>
+                <span>PDF / IMG</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-step" id="tstep2" data-step="2">
+            <div class="t-step-bubble">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+            </div>
+            <div class="t-step-num">02</div>
+            <div class="t-step-body">
+              <h3>L'IA traite et classe</h3>
+              <p>Notre moteur d'IA analyse chaque document, reconnaît le fournisseur, la catégorie et détecte les anomalies en temps réel.</p>
+              <div class="t-step-tags">
+                <span>Classification</span>
+                <span>Anomalies</span>
+                <span>99.8% précision</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-step" id="tstep3" data-step="3">
+            <div class="t-step-bubble">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="t-step-num">03</div>
+            <div class="t-step-body">
+              <h3>Contrôle &amp; Validation</h3>
+              <p>Vérifiez les données extraites, gérez les notes de frais et suivez les validations par utilisateur. Les doublons sont automatiquement détectés.</p>
+              <div class="t-step-tags">
+                <span>Validation</span>
+                <span>Notes de frais</span>
+                <span>Anti-doublon</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-step" id="tstep4" data-step="4">
+            <div class="t-step-bubble">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div class="t-step-num">04</div>
+            <div class="t-step-body">
+              <h3>Livrables générés automatiquement</h3>
+              <p>TVA, bilan, liasse fiscale — tout est généré et transmis directement à la DGI.</p>
+              <div class="t-step-tags">
+                <span>TVA</span>
+                <span>Liasse fiscale</span>
+                <span>Dépôt DGI ✓</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Side illustration -->
+        <div class="timeline-visual">
+          <img
+            src="assets/images/ai-documents.png"
+            alt="AI Document Processing"
+            class="hiw-illustration"
+            id="hiwIllustration"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       TRUST / SOCIAL PROOF
+       ======================================================== -->
+  <section class="trust-section section-pad" id="trust">
+    <div class="container">
+
+      <!-- KPI Counters -->
+      <div class="kpi-row reveal-up">
+        <div class="kpi-item">
+          <div class="kpi-number" data-target="80" data-suffix="%" data-prefix="+">0%</div>
+          <div class="kpi-label">Gain de temps</div>
+          <div class="kpi-desc">sur les tâches de saisie</div>
+        </div>
+        <div class="kpi-divider"></div>
+        <div class="kpi-item">
+          <div class="kpi-number" data-target="0" data-suffix="">0</div>
+          <div class="kpi-label">Erreur de saisie</div>
+          <div class="kpi-desc">grâce à l'IA de classification</div>
+        </div>
+        <div class="kpi-divider"></div>
+        <div class="kpi-item">
+          <div class="kpi-number" data-target="100" data-suffix="%">0%</div>
+          <div class="kpi-label">Conformité fiscale</div>
+          <div class="kpi-desc">dépôt direct vers la DGI</div>
+        </div>
+        <div class="kpi-divider"></div>
+        <div class="kpi-item">
+          <div class="kpi-number" data-target="500" data-suffix="+">0</div>
+          <div class="kpi-label">Cabinets clients</div>
+          <div class="kpi-desc">fiduciaires &amp; entreprises</div>
+        </div>
+      </div>
+
+      <!-- Testimonial slider -->
+      <div class="section-header" style="margin-top:5rem;">
+        <span class="section-tag reveal-up">Témoignages</span>
+        <h2 class="section-title reveal-up" style="--delay:.06s">Ce que disent nos clients</h2>
+      </div>
+
+      <div class="testimonial-slider reveal-up" style="--delay:.12s" id="testimonialSlider">
+        <div class="slider-track" id="sliderTrack">
+
+          <div class="t-card" data-index="0">
+            <div class="t-card-stars">★★★★★</div>
+            <p class="t-card-quote">"Smart GED a transformé notre fiduciaire. Ce qui prenait 2 jours se fait maintenant en 2 heures. L'IA est bluffante de précision."</p>
+            <div class="t-card-author">
+              <div class="t-avatar-large" style="background:linear-gradient(135deg,#667eea,#764ba2)">KA</div>
+              <div>
+                <div class="t-name">Karim Alaoui</div>
+                <div class="t-role">Directeur, Fiduciaire Atlas</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-card" data-index="1">
+            <div class="t-card-stars">★★★★★</div>
+            <p class="t-card-quote">"La génération automatique de la TVA et le dépôt DGI nous font gagner un temps précieux. Nous avons réduit nos erreurs à zéro depuis le premier mois."</p>
+            <div class="t-card-author">
+              <div class="t-avatar-large" style="background:linear-gradient(135deg,#f093fb,#f5576c)">SB</div>
+              <div>
+                <div class="t-name">Sara Benjelloun</div>
+                <div class="t-role">Expert-Comptable, Cabinet Zenith</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-card" data-index="2">
+            <div class="t-card-stars">★★★★★</div>
+            <p class="t-card-quote">"Implémentation rapide, interface intuitive et support réactif. Smart GED est devenu indispensable dans notre workflow comptable au quotidien."</p>
+            <div class="t-card-author">
+              <div class="t-avatar-large" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">MO</div>
+              <div>
+                <div class="t-name">Mohammed Ouali</div>
+                <div class="t-role">DAF, Groupe PME Digital</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-card" data-index="3">
+            <div class="t-card-stars">★★★★★</div>
+            <p class="t-card-quote">"Smart GED a revolutionné notre cabinet. La classification automatique économise des heures de travail chaque semaine. Excellent produit !"</p>
+            <div class="t-card-author">
+              <div class="t-avatar-large" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">RA</div>
+              <div>
+                <div class="t-name">Rachid Alami</div>
+                <div class="t-role">Expert-Comptable, InnovFinance</div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /track -->
+
+        <!-- Slider controls -->
+        <div class="slider-controls">
+          <button class="slider-btn slider-prev" id="sliderPrev" aria-label="Précédent">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="slider-dots" id="sliderDots">
+            <button class="s-dot active" data-slide="0"></button>
+            <button class="s-dot" data-slide="1"></button>
+            <button class="s-dot" data-slide="2"></button>
+            <button class="s-dot" data-slide="3"></button>
+          </div>
+          <button class="slider-btn slider-next" id="sliderNext" aria-label="Suivant">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================
+       FINAL CTA
+       ======================================================== -->
+  <section class="cta-section section-pad" id="cta">
+    <canvas id="ctaParticles" class="cta-particles"></canvas>
+    <div class="cta-orb cta-orb-1"></div>
+    <div class="cta-orb cta-orb-2"></div>
+    <div class="cta-orb cta-orb-3"></div>
+
+    <div class="container cta-inner">
+      <div class="cta-badge reveal-up">🚀 Démarrez en moins de 24h</div>
+
+      <h2 class="cta-title reveal-up" style="--delay:.08s">
+        Passez à la comptabilité<br/>
+        <span class="cta-gradient-text">intelligente dès aujourd'hui</span>
+      </h2>
+
+      <p class="cta-subtitle reveal-up" style="--delay:.16s">
+        Rejoignez plus de 500 cabinets qui automatisent leur comptabilité avec Smart GED. Démo gratuite, configuration en 24h.
+      </p>
+
+      <div class="cta-actions reveal-up" style="--delay:.24s">
+        <a href="#" class="btn btn-white btn-xl btn-pulse" id="ctaDemoBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Demander une démo gratuite
+        </a>
+        <a href="#features" class="btn btn-glass-white btn-xl">En savoir plus</a>
+      </div>
+
+      <div class="cta-guarantees reveal-up" style="--delay:.32s">
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Aucune carte requise</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Configuration en 24h</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Support dédié</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 100% conforme DGI</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       FOOTER
+       ======================================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <img src="assets/images/logo.png" alt="Smart GED" class="logo-img footer-logo" />
+        </a>
+        <p class="footer-desc">Comptabilité intelligente propulsée par l'IA. Automatisez vos déclarations fiscales.</p>
+        <div class="footer-socials">
+          <a href="#" class="soc-btn" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="soc-btn" aria-label="Twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Produit</h4>
+        <a href="#features">Fonctionnalités</a>
+        <a href="#how-it-works">Comment ça marche</a>
+        <a href="#pricing">Tarifs</a>
+        <a href="#">Changelog</a>
+      </div>
+      <div class="footer-col">
+        <h4>Secteurs</h4>
+        <a href="#">Fiduciaires</a>
+        <a href="#">PME</a>
+        <a href="#">Grands groupes</a>
+        <a href="#">Expert-comptables</a>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <a href="#">Mentions légales</a>
+        <a href="#">Confidentialité</a>
+        <a href="#">CGU</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2024 Smart GED. Tous droits réservés.</p>
+        <p>Fait avec ❤️ pour les comptables innovants</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================
+       MOBILE FLOATING CTA
+       ======================================================== -->
+  <div class="mobile-cta-fab" id="mobileFab">
+    <a href="#cta" class="fab-btn" id="fabBtn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Demander une démo
+    </a>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
